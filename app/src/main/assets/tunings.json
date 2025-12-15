@@ -1,0 +1,17 @@
+[
+  {
+    "instrument": "Guitar",
+    "name": "Standard",
+    "strings": ["E2", "A2", "D3", "G3", "B3", "E4"]
+  },
+  {
+    "instrument": "Guitar",
+    "name": "Drop D",
+    "strings": ["D2", "A2", "D3", "G3", "B3", "E4"]
+  },
+  {
+    "instrument": "Ukulele",
+    "name": "Standard",
+    "strings": ["G4", "C4", "E4", "A4"]
+  }
+]

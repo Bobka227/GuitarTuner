@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/editInstrument"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Instrument (например: Guitar)"
+        android:inputType="text" />
+
+    <EditText
+        android:id="@+id/editName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Name (например: Standard)"
+        android:inputType="text"
+        android:layout_marginTop="8dp"/>
+
+    <EditText
+        android:id="@+id/editStrings"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Strings (например: E2 A2 D3 G3 B3 E4)"
+        android:inputType="text"
+        android:layout_marginTop="8dp"/>
+</LinearLayout>

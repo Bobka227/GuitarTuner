@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GuitarTunaStudent</string>
+
+    <string name="tuning_prefix">Tuning:</string>
+    <string name="dark_theme">Dark theme</string>
+    <string name="auto_mode">AUTO</string>
+
+    <string name="freq_label">Frequency</string>
+    <string name="freq_placeholder">Frequency: -- Hz</string>
+    <string name="freq_with_value">Frequency: %.1f Hz</string>
+    <string name="note_prefix">Note: %1$s</string>
+
+    <string name="hint_play_string">Pluck a string</string>
+    <string name="hint_in_tune">Perfectly in tune</string>
+    <string name="hint_tune_down">Tune DOWN by %.1f cents</string>
+    <string name="hint_tune_up">Tune UP by %.1f cents</string>
+
+    <string name="btn_start_listening">Start listening</string>
+    <string name="btn_stop">Stop</string>
+    <string name="btn_choose_tuning">Choose tuning</string>
+
+    <string name="title_choose_tuning">Choose tuning</string>
+</resources>
